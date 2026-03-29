@@ -11,6 +11,7 @@ fun Application.module() {
     configureMonitoring()
     configureHTTP()
     configureStatusPages()
+    configureFirebase()
     configureSockets()
     configureRouting()
 }

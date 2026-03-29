@@ -8,3 +8,9 @@ data class ChatMessage(
     val text: String,
     val timestamp: Long = System.currentTimeMillis()
 )
+
+@Serializable
+data class TokenRegistration(
+    val userId: String,
+    val token: String
+)
